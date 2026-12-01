@@ -175,8 +175,8 @@
         </div>
       </div>
 
-      <!-- Compact, Sharp Centered Desktop Showcase Frame (subtle parallax on scroll) -->
-      <div id="hero-parallax" class="hero-stagger-3 mt-10 lg:mt-12 max-w-2xl mx-auto will-change-transform">
+      <!-- Centered Desktop Showcase Frame matching page showcase width -->
+      <div id="hero-parallax" class="hero-stagger-3 mt-10 lg:mt-12 max-w-4xl mx-auto will-change-transform">
         <div class="rounded-md border border-zinc-200 bg-white shadow-[0_20px_50px_-15px_rgba(0,0,0,0.12)] overflow-hidden">
           <div class="px-3.5 py-2 bg-gradient-to-b from-zinc-50 to-[#f5f5f7] border-b border-zinc-200 flex items-center justify-between">
             <div class="flex items-center gap-1.5">
@@ -193,18 +193,14 @@
         </div>
       </div>
 
-      <!-- Large Featured C RTOS Kernel Showcase -->
-      <div class="mt-14 max-w-4xl mx-auto">
-        <div onclick="openLightbox('assets/kernel_test_3.jpg', 'ANSA Drone Kernel — Priority Scheduler & 800-Tick Accuracy Report')" class="reveal-item scroll-glide rounded-md bg-white border border-zinc-200 hover:border-zinc-400 overflow-hidden cursor-zoom-in transition-colors shadow-sm">
-          <div class="bg-zinc-950 overflow-hidden">
-            <img src="assets/kernel_test_3.jpg" alt="ANSA Drone Kernel Scheduler" class="w-full h-auto block" />
-          </div>
-          <div class="p-5 border-t border-zinc-200 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-            <div>
-              <h3 class="font-sans font-semibold tracking-tight text-base text-zinc-950">C RTOS Kernel &amp; Priority Scheduler</h3>
-              <p class="text-xs text-zinc-600 mt-0.5">Preemptive task scheduler, sensor APIs, and failsafe tracing on ARM Cortex-M4.</p>
-            </div>
-          </div>
+      <!-- Large Featured C RTOS Kernel Showcase (Apple-style caption above) -->
+      <div class="mt-16 max-w-4xl mx-auto">
+        <div class="text-center max-w-xl mx-auto mb-6 reveal-item">
+          <h3 class="font-display font-semibold tracking-tight text-2xl sm:text-3xl text-zinc-950">Real-time C RTOS kernel.</h3>
+          <p class="text-sm sm:text-base text-zinc-600 mt-2 leading-relaxed">Preemptive task scheduling, sensor APIs, and failsafe tracing on ARM Cortex-M4.</p>
+        </div>
+        <div onclick="openLightbox('assets/kernel_test_3.jpg', 'ANSA Drone Kernel — Priority Scheduler & 800-Tick Accuracy Report')" class="reveal-item scroll-glide rounded-md bg-zinc-950 border border-zinc-200 hover:border-zinc-400 overflow-hidden cursor-zoom-in transition-colors shadow-[0_20px_50px_-15px_rgba(0,0,0,0.12)]">
+          <img src="assets/kernel_test_3.jpg" alt="ANSA Drone Kernel Scheduler" class="w-full h-auto block" />
         </div>
       </div>
     </div>
@@ -501,15 +497,13 @@
       </div>
 
       <!-- Large Featured Control Architecture Diagram right after Configurator -->
-      <div class="mt-14 max-w-4xl mx-auto">
-        <div onclick="openLightbox('assets/multi_drone.jpg', 'Control Architecture — Kernel, FSM, Controllers, Mixer & DShot')" class="reveal-item scroll-glide rounded-md bg-white border border-zinc-200 hover:border-zinc-400 overflow-hidden cursor-zoom-in transition-colors shadow-sm">
-          <div class="bg-zinc-950 overflow-hidden">
-            <img src="assets/multi_drone.jpg" alt="ANSA Control Architecture" class="w-full h-auto block" />
-          </div>
-          <div class="p-5 border-t border-zinc-200">
-            <h3 class="font-sans font-semibold tracking-tight text-base text-zinc-950">Kernel-to-ESC Control Architecture</h3>
-            <p class="text-xs sm:text-sm text-zinc-600 mt-1">Routes FSM setpoints through Position and Attitude controllers and Mixer into either Simulation or the DShot Driver and physical ESC.</p>
-          </div>
+      <div class="mt-16 max-w-4xl mx-auto">
+        <div class="text-center max-w-xl mx-auto mb-6 reveal-item">
+          <h3 class="font-display font-semibold tracking-tight text-2xl sm:text-3xl text-zinc-950">Kernel-to-ESC control loop.</h3>
+          <p class="text-sm sm:text-base text-zinc-600 mt-2 leading-relaxed">Routes FSM setpoints through Position and Attitude controllers into simulation or DShot.</p>
+        </div>
+        <div onclick="openLightbox('assets/multi_drone.jpg', 'Control Architecture — Kernel, FSM, Controllers, Mixer & DShot')" class="reveal-item scroll-glide rounded-md bg-zinc-950 border border-zinc-200 hover:border-zinc-400 overflow-hidden cursor-zoom-in transition-colors shadow-[0_20px_50px_-15px_rgba(0,0,0,0.12)]">
+          <img src="assets/multi_drone.jpg" alt="ANSA Control Architecture" class="w-full h-auto block" />
         </div>
       </div>
     </div>
@@ -599,15 +593,13 @@
       </div>
 
       <!-- Large Featured HIL Testbed Showcase -->
-      <div class="mt-12 max-w-4xl mx-auto">
-        <div onclick="openLightbox('assets/setup_runtime.jpg', 'STM32 Nucleo & Companion Hardware-in-the-Loop Bench')" class="reveal-item scroll-glide rounded-md bg-white border border-zinc-200 hover:border-zinc-400 overflow-hidden cursor-zoom-in transition-colors shadow-sm">
-          <div class="bg-zinc-950 overflow-hidden">
-            <img src="assets/setup_runtime.jpg" alt="STM32 HIL Bench" class="w-full h-auto block" />
-          </div>
-          <div class="p-5 border-t border-zinc-200">
-            <h3 class="font-sans font-semibold tracking-tight text-base text-zinc-950">Hardware-in-the-Loop Testbed</h3>
-            <p class="text-xs sm:text-sm text-zinc-600 mt-1">Physical STM32 Nucleo-F446RE and companion compute board running the ANSA execution runtime.</p>
-          </div>
+      <div class="mt-16 max-w-4xl mx-auto">
+        <div class="text-center max-w-xl mx-auto mb-6 reveal-item">
+          <h3 class="font-display font-semibold tracking-tight text-2xl sm:text-3xl text-zinc-950">Verified on real silicon.</h3>
+          <p class="text-sm sm:text-base text-zinc-600 mt-2 leading-relaxed">Physical STM32 Nucleo-F446RE and companion compute board running the ANSA execution runtime.</p>
+        </div>
+        <div onclick="openLightbox('assets/setup_runtime.jpg', 'STM32 Nucleo & Companion Hardware-in-the-Loop Bench')" class="reveal-item scroll-glide rounded-md bg-zinc-950 border border-zinc-200 hover:border-zinc-400 overflow-hidden cursor-zoom-in transition-colors shadow-[0_20px_50px_-15px_rgba(0,0,0,0.12)]">
+          <img src="assets/setup_runtime.jpg" alt="STM32 HIL Bench" class="w-full h-auto block" />
         </div>
       </div>
     </div>
