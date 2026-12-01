@@ -78,28 +78,28 @@
     }
   </style>
 </head>
-<body class="antialiased selection:bg-white/15 selection:text-white">
+<body class="antialiased selection:bg-white/15 selection:text-zinc-100">
 
   <!-- TOP NAVIGATION -->
-  <header class="sticky top-0 z-40 bg-[#0B0C0E]/90 backdrop-blur-md border-b border-[#23262F]">
+  <header class="sticky top-0 z-40 bg-zinc-950/90 backdrop-blur-md border-b border-zinc-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
       <a href="#overview" class="flex items-center shrink-0">
         <img src="assets/spaceborn-logo.png" alt="SPACEBORN" class="h-4 sm:h-[18px] w-auto object-contain" />
       </a>
 
       <nav class="hidden md:flex items-center gap-7 text-xs font-medium text-zinc-400">
-        <a href="#overview" class="hover:text-white transition-colors">Overview</a>
-        <a href="#studio-demo" class="hover:text-white transition-colors">Configurator</a>
-        <a href="#workflow" class="hover:text-white transition-colors">Workflow</a>
-        <a href="#architecture" class="hover:text-white transition-colors">Architecture</a>
-        <a href="#hardware" class="hover:text-white transition-colors">Hardware</a>
+        <a href="#overview" class="hover:text-zinc-100 transition-colors">Overview</a>
+        <a href="#studio-demo" class="hover:text-zinc-100 transition-colors">Configurator</a>
+        <a href="#workflow" class="hover:text-zinc-100 transition-colors">Workflow</a>
+        <a href="#architecture" class="hover:text-zinc-100 transition-colors">Architecture</a>
+        <a href="#hardware" class="hover:text-zinc-100 transition-colors">Hardware</a>
       </nav>
 
       <div class="flex items-center gap-2.5">
-        <a href="#architecture" class="hidden sm:inline-flex items-center px-3.5 py-2 rounded-lg bg-[#121418] hover:bg-[#181B20] border border-[#23262F] text-zinc-200 text-xs font-medium transition-colors">
+        <a href="#architecture" class="hidden sm:inline-flex items-center px-3.5 py-2 rounded-md bg-zinc-900/40 hover:bg-zinc-900 border border-zinc-800 text-zinc-200 text-xs font-medium transition-colors">
           Architecture
         </a>
-        <a href="#studio-demo" class="px-4 py-2 rounded-lg bg-zinc-100 hover:bg-white text-[#0B0C0E] text-xs font-semibold transition-colors">
+        <a href="#studio-demo" class="px-4 py-2 rounded-md bg-zinc-100 hover:bg-white text-zinc-950 text-xs font-semibold transition-colors">
           Configurator
         </a>
       </div>
@@ -177,12 +177,12 @@
   </section>
 
   <!-- INTERACTIVE ANSA STUDIO UI DEMO (PURE FRONTEND) -->
-  <section id="studio-demo" class="py-16 lg:py-24 border-b border-[#23262F] bg-[#0D0F13]">
+  <section id="studio-demo" class="py-16 lg:py-24 border-b border-zinc-800 bg-zinc-950">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
         <div>
-          <h2 class="font-display font-bold text-2xl sm:text-3xl text-white">
+          <h2 class="font-sans font-semibold text-2xl sm:text-3xl tracking-tight text-zinc-100">
             ANSA Studio Configurator
           </h2>
           <p class="text-sm text-zinc-400 mt-1.5 max-w-2xl">
@@ -190,20 +190,20 @@
           </p>
         </div>
 
-        <button onclick="resetDemo()" class="self-start md:self-auto px-3.5 py-2 rounded-lg bg-[#0E131B] hover:bg-[#151C28] border border-[#23262F] font-mono text-xs text-zinc-300 transition-colors">
+        <button onclick="resetDemo()" class="self-start md:self-auto px-3.5 py-2 rounded-md bg-zinc-900/40 hover:bg-zinc-900 border border-zinc-800 font-sans font-medium text-xs text-zinc-200 transition-colors">
           Reset Configuration
         </button>
       </div>
 
       <!-- Desktop App Window Frame -->
-      <div class="rounded-2xl bg-[#111318] border border-[#23262F] overflow-hidden shadow-2xl">
+      <div class="rounded-md bg-zinc-900/40 border border-zinc-800 overflow-hidden shadow-2xl">
 
         <!-- Window Titlebar -->
-        <div class="px-4 py-3 bg-[#161920] border-b border-[#23262F] flex flex-wrap items-center justify-between gap-3">
+        <div class="px-4 py-3 bg-zinc-900/60 border-b border-zinc-800 flex flex-wrap items-center justify-between gap-3">
           <div class="flex items-center gap-2.5">
-            <span class="w-2.5 h-2.5 rounded-full bg-slate-700"></span>
-            <span class="w-2.5 h-2.5 rounded-full bg-slate-700"></span>
-            <span class="w-2.5 h-2.5 rounded-full bg-slate-700"></span>
+            <span class="w-2.5 h-2.5 rounded-full bg-zinc-700"></span>
+            <span class="w-2.5 h-2.5 rounded-full bg-zinc-700"></span>
+            <span class="w-2.5 h-2.5 rounded-full bg-zinc-700"></span>
             <span class="ml-2 font-mono text-xs text-zinc-300">ANSA Studio — Project Configurator</span>
           </div>
           <div class="flex items-center gap-2 font-mono text-[11px]">
@@ -215,31 +215,31 @@
         </div>
 
         <!-- Stage Stepper Tabs -->
-        <div class="px-4 py-2.5 bg-[#0E1015] border-b border-[#23262F] flex flex-wrap gap-2 font-mono text-xs" id="demo-stepper">
-          <button onclick="setDemoStep(1)" data-step="1" class="step-btn px-3 py-1.5 rounded-lg bg-white/10 text-white border border-zinc-400/50">1. Vehicle</button>
-          <button onclick="setDemoStep(2)" data-step="2" class="step-btn px-3 py-1.5 rounded-lg bg-[#0E131B] text-zinc-400 border border-[#23262F] hover:text-white">2. Board / Controller</button>
-          <button onclick="setDemoStep(3)" data-step="3" class="step-btn px-3 py-1.5 rounded-lg bg-[#0E131B] text-zinc-400 border border-[#23262F] hover:text-white">3. Sensors</button>
-          <button onclick="setDemoStep(4)" data-step="4" class="step-btn px-3 py-1.5 rounded-lg bg-[#0E131B] text-zinc-400 border border-[#23262F] hover:text-white">4. Application &amp; Safety</button>
-          <button onclick="setDemoStep(5)" data-step="5" class="step-btn px-3 py-1.5 rounded-lg bg-[#0E131B] text-zinc-400 border border-[#23262F] hover:text-white">5. Build &amp; Flash</button>
+        <div class="px-4 py-2.5 bg-zinc-950 border-b border-zinc-800 flex flex-wrap gap-2 font-sans text-xs font-medium" id="demo-stepper">
+          <button onclick="setDemoStep(1)" data-step="1" class="step-btn px-3 py-1.5 rounded-md bg-white/10 text-zinc-100 border border-zinc-400/50">1. Vehicle</button>
+          <button onclick="setDemoStep(2)" data-step="2" class="step-btn px-3 py-1.5 rounded-md bg-zinc-900/40 text-zinc-400 border border-zinc-800 hover:text-zinc-100">2. Board / Controller</button>
+          <button onclick="setDemoStep(3)" data-step="3" class="step-btn px-3 py-1.5 rounded-md bg-zinc-900/40 text-zinc-400 border border-zinc-800 hover:text-zinc-100">3. Sensors</button>
+          <button onclick="setDemoStep(4)" data-step="4" class="step-btn px-3 py-1.5 rounded-md bg-zinc-900/40 text-zinc-400 border border-zinc-800 hover:text-zinc-100">4. Application &amp; Safety</button>
+          <button onclick="setDemoStep(5)" data-step="5" class="step-btn px-3 py-1.5 rounded-md bg-zinc-900/40 text-zinc-400 border border-zinc-800 hover:text-zinc-100">5. Build &amp; Flash</button>
         </div>
 
         <!-- Main Workspace Grid -->
         <div class="grid grid-cols-1 lg:grid-cols-12">
 
           <!-- Left 8 Cols: Active Stage Panel -->
-          <div class="lg:col-span-8 p-5 sm:p-6 border-b lg:border-b-0 lg:border-r border-[#23262F] min-h-[430px] flex flex-col justify-between">
+          <div class="lg:col-span-8 p-5 sm:p-6 border-b lg:border-b-0 lg:border-r border-zinc-800 min-h-[430px] flex flex-col justify-between">
 
             <!-- STEP 1: VEHICLE SELECTION -->
             <div id="step-panel-1" class="step-panel panel-fade space-y-5">
               <div>
-                <h3 class="font-display font-semibold text-lg text-white">Select Vehicle Category</h3>
+                <h3 class="font-sans font-semibold tracking-tight text-lg text-zinc-100">Select Vehicle Category</h3>
                 <p class="text-xs text-zinc-400 mt-1">
                   Your vehicle choice filters compatible controllers, required sensors, control loops, and failsafe behaviors.
                 </p>
               </div>
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="vehicle-grid"></div>
               <div class="flex justify-end pt-2">
-                <button onclick="setDemoStep(2)" class="px-4 py-2 rounded-lg bg-zinc-100 hover:bg-white text-[#0B0C0E] font-mono font-semibold text-xs transition-colors">
+                <button onclick="setDemoStep(2)" class="px-4 py-2 rounded-md bg-zinc-100 hover:bg-white text-zinc-950 font-sans font-semibold text-xs transition-colors">
                   Next: Select Board &rarr;
                 </button>
               </div>
@@ -248,15 +248,15 @@
             <!-- STEP 2: BOARD / CONTROLLER SELECTION -->
             <div id="step-panel-2" class="step-panel hidden panel-fade space-y-5">
               <div>
-                <h3 class="font-display font-semibold text-lg text-white">Select Controller / Board Pack</h3>
+                <h3 class="font-sans font-semibold tracking-tight text-lg text-zinc-100">Select Controller / Board Pack</h3>
                 <p class="text-xs text-zinc-400 mt-1">
                   Validated hardware profiles define MCU specs, peripheral buses, integrated sensors, and CMake firmware targets.
                 </p>
               </div>
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="board-grid"></div>
               <div class="flex justify-between pt-2">
-                <button onclick="setDemoStep(1)" class="px-4 py-2 rounded-lg bg-[#161920] border border-[#23262F] text-zinc-300 font-mono text-xs">&larr; Back</button>
-                <button onclick="setDemoStep(3)" class="px-4 py-2 rounded-lg bg-zinc-100 hover:bg-white text-[#0B0C0E] font-mono font-semibold text-xs transition-colors">
+                <button onclick="setDemoStep(1)" class="px-4 py-2 rounded-md bg-zinc-900/60 border border-zinc-800 text-zinc-300 font-mono text-xs">&larr; Back</button>
+                <button onclick="setDemoStep(3)" class="px-4 py-2 rounded-md bg-zinc-100 hover:bg-white text-zinc-950 font-sans font-semibold text-xs transition-colors">
                   Next: Configure Sensors &rarr;
                 </button>
               </div>
@@ -265,15 +265,15 @@
             <!-- STEP 3: SENSOR CONFIGURATION -->
             <div id="step-panel-3" class="step-panel hidden panel-fade space-y-5">
               <div>
-                <h3 class="font-display font-semibold text-lg text-white">Configure Sensors &amp; Peripherals</h3>
+                <h3 class="font-sans font-semibold tracking-tight text-lg text-zinc-100">Configure Sensors &amp; Peripherals</h3>
                 <p class="text-xs text-zinc-400 mt-1">
                   Integrated board sensors are pre-detected. Toggle external sensors to test bus, pin, and driver compatibility in real time.
                 </p>
               </div>
               <div class="space-y-4" id="sensor-groups"></div>
               <div class="flex justify-between pt-2">
-                <button onclick="setDemoStep(2)" class="px-4 py-2 rounded-lg bg-[#161920] border border-[#23262F] text-zinc-300 font-mono text-xs">&larr; Back</button>
-                <button onclick="setDemoStep(4)" class="px-4 py-2 rounded-lg bg-zinc-100 hover:bg-white text-[#0B0C0E] font-mono font-semibold text-xs transition-colors">
+                <button onclick="setDemoStep(2)" class="px-4 py-2 rounded-md bg-zinc-900/60 border border-zinc-800 text-zinc-300 font-mono text-xs">&larr; Back</button>
+                <button onclick="setDemoStep(4)" class="px-4 py-2 rounded-md bg-zinc-100 hover:bg-white text-zinc-950 font-sans font-semibold text-xs transition-colors">
                   Next: Application &amp; Safety &rarr;
                 </button>
               </div>
@@ -282,7 +282,7 @@
             <!-- STEP 4: APPLICATION & FAILSAFE -->
             <div id="step-panel-4" class="step-panel hidden panel-fade space-y-5">
               <div>
-                <h3 class="font-display font-semibold text-lg text-white">Application Purpose &amp; Failsafe Rules</h3>
+                <h3 class="font-sans font-semibold tracking-tight text-lg text-zinc-100">Application Purpose &amp; Failsafe Rules</h3>
                 <p class="text-xs text-zinc-400 mt-1">
                   Application selection marks mandatory sensors and configures vehicle-specific fault responses.
                 </p>
@@ -290,12 +290,12 @@
 
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="app-grid"></div>
 
-              <div class="p-4 rounded-xl bg-[#0B0C0E] border border-[#23262F] space-y-3">
-                <div class="font-mono text-xs text-white font-semibold">SAFETY &amp; FAILSAFE RESPONSES</div>
+              <div class="p-4 rounded-md bg-zinc-950 border border-zinc-800 space-y-3">
+                <div class="font-sans text-xs font-semibold text-zinc-100">SAFETY &amp; FAILSAFE RESPONSES</div>
                 <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
                   <div>
                     <label class="block font-mono text-[10px] text-zinc-500 mb-1">SIGNAL / GPS LOSS</label>
-                    <select id="fs-gps" onchange="updateDemo()" class="w-full bg-[#111318] border border-[#23262F] rounded-lg px-2.5 py-2 font-mono text-xs text-slate-200">
+                    <select id="fs-gps" onchange="updateDemo()" class="w-full bg-zinc-900/40 border border-zinc-800 rounded-md px-2.5 py-2 font-mono text-xs text-zinc-100">
                       <option value="Return to Home">Return to Home</option>
                       <option value="Controlled Land / Stop">Controlled Land / Stop</option>
                       <option value="Hold Position">Hold Position</option>
@@ -303,14 +303,14 @@
                   </div>
                   <div>
                     <label class="block font-mono text-[10px] text-zinc-500 mb-1">CRITICAL BATTERY</label>
-                    <select id="fs-batt" onchange="updateDemo()" class="w-full bg-[#111318] border border-[#23262F] rounded-lg px-2.5 py-2 font-mono text-xs text-slate-200">
+                    <select id="fs-batt" onchange="updateDemo()" class="w-full bg-zinc-900/40 border border-zinc-800 rounded-md px-2.5 py-2 font-mono text-xs text-zinc-100">
                       <option value="Emergency Land / Safe Stop">Emergency Land / Safe Stop</option>
                       <option value="RTL Immediately">RTL Immediately</option>
                     </select>
                   </div>
                   <div>
                     <label class="block font-mono text-[10px] text-zinc-500 mb-1">MOTOR / SENSOR FAULT</label>
-                    <select id="fs-fault" onchange="updateDemo()" class="w-full bg-[#111318] border border-[#23262F] rounded-lg px-2.5 py-2 font-mono text-xs text-slate-200">
+                    <select id="fs-fault" onchange="updateDemo()" class="w-full bg-zinc-900/40 border border-zinc-800 rounded-md px-2.5 py-2 font-mono text-xs text-zinc-100">
                       <option value="Safe State & Disarm">Safe State &amp; Disarm</option>
                       <option value="Degraded Fallback">Degraded Fallback</option>
                     </select>
@@ -319,8 +319,8 @@
               </div>
 
               <div class="flex justify-between pt-2">
-                <button onclick="setDemoStep(3)" class="px-4 py-2 rounded-lg bg-[#161920] border border-[#23262F] text-zinc-300 font-mono text-xs">&larr; Back</button>
-                <button onclick="setDemoStep(5)" class="px-4 py-2 rounded-lg bg-zinc-100 hover:bg-white text-[#0B0C0E] font-mono font-semibold text-xs transition-colors">
+                <button onclick="setDemoStep(3)" class="px-4 py-2 rounded-md bg-zinc-900/60 border border-zinc-800 text-zinc-300 font-mono text-xs">&larr; Back</button>
+                <button onclick="setDemoStep(5)" class="px-4 py-2 rounded-md bg-zinc-100 hover:bg-white text-zinc-950 font-sans font-semibold text-xs transition-colors">
                   Next: Build &amp; Flash &rarr;
                 </button>
               </div>
@@ -330,29 +330,29 @@
             <div id="step-panel-5" class="step-panel hidden panel-fade space-y-5">
               <div class="flex flex-wrap items-center justify-between gap-3">
                 <div>
-                  <h3 class="font-display font-semibold text-lg text-white">Firmware Generation, Build &amp; Flash</h3>
+                  <h3 class="font-sans font-semibold tracking-tight text-lg text-zinc-100">Firmware Generation, Build &amp; Flash</h3>
                   <p class="text-xs text-zinc-400 mt-1">
                     Simulates local CMake + Ninja + ARM GCC compilation and STM32_Programmer_CLI flashing.
                   </p>
                 </div>
                 <div class="flex items-center gap-2">
-                  <button onclick="runDemoBuild()" id="btn-build" class="px-3.5 py-2 rounded-lg bg-[#161920] hover:bg-[#192334] border border-slate-700 font-mono text-xs text-white transition-colors">
+                  <button onclick="runDemoBuild()" id="btn-build" class="px-3.5 py-2 rounded-md bg-zinc-900/60 hover:bg-zinc-900 border border-slate-700 font-mono text-xs text-zinc-100 transition-colors">
                     1. Build Firmware
                   </button>
-                  <button onclick="runDemoFlash()" id="btn-flash" class="px-3.5 py-2 rounded-lg bg-zinc-100 hover:bg-white text-[#0B0C0E] font-mono font-semibold text-xs transition-colors">
+                  <button onclick="runDemoFlash()" id="btn-flash" class="px-3.5 py-2 rounded-md bg-zinc-100 hover:bg-white text-zinc-950 font-sans font-semibold text-xs transition-colors">
                     2. Flash Target
                   </button>
                 </div>
               </div>
 
               <!-- Animated Build & Flash Pipeline Visual -->
-              <div class="p-4 rounded-xl bg-[#0B0C0E] border border-[#23262F] flex items-center justify-between gap-2 font-mono text-[11px]">
+              <div class="p-4 rounded-md bg-zinc-950 border border-zinc-800 flex items-center justify-between gap-2 font-mono text-[11px]">
                 <div class="flex items-center gap-2.5">
-                  <div class="w-9 h-9 rounded-lg bg-[#111318] border border-[#23262F] flex items-center justify-center text-zinc-300">
+                  <div class="w-9 h-9 rounded-md bg-zinc-900/40 border border-zinc-800 flex items-center justify-center text-zinc-300">
                     <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="M9 15l2 2 4-4"/></svg>
                   </div>
                   <div>
-                    <div class="text-white">ansa_fw_v1.1.bin</div>
+                    <div class="text-zinc-100">ansa_fw_v1.1.bin</div>
                     <div class="text-[10px] text-zinc-500">CMake + Ninja</div>
                   </div>
                 </div>
@@ -365,11 +365,11 @@
                 </div>
 
                 <div class="flex items-center gap-2.5">
-                  <div id="flash-target-icon" class="w-9 h-9 rounded-lg bg-[#111318] border border-[#23262F] flex items-center justify-center text-zinc-300 transition-colors">
+                  <div id="flash-target-icon" class="w-9 h-9 rounded-md bg-zinc-900/40 border border-zinc-800 flex items-center justify-center text-zinc-300 transition-colors">
                     <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3"/></svg>
                   </div>
                   <div>
-                    <div id="flash-target-name" class="text-white">Target MCU</div>
+                    <div id="flash-target-name" class="text-zinc-100">Target MCU</div>
                     <div id="flash-target-state" class="text-[10px] text-zinc-500">Standby</div>
                   </div>
                 </div>
@@ -381,16 +381,16 @@
                   <span id="flash-status-label">IDLE — READY TO BUILD</span>
                   <span id="flash-pct">0%</span>
                 </div>
-                <div class="w-full h-2 rounded-full bg-[#0B0C0E] border border-[#23262F] overflow-hidden">
+                <div class="w-full h-2 rounded-full bg-zinc-950 border border-zinc-800 overflow-hidden">
                   <div id="flash-progress-bar" class="h-full w-0 bg-zinc-200 transition-all duration-300"></div>
                 </div>
               </div>
 
               <!-- Build & Flash Output Console -->
-              <pre id="demo-console" class="p-4 rounded-xl bg-[#0B0C0E] border border-[#23262F] font-mono text-[11px] text-zinc-300 h-56 overflow-y-auto leading-relaxed"></pre>
+              <pre id="demo-console" class="p-4 rounded-md bg-zinc-950 border border-zinc-800 font-mono text-[11px] text-zinc-300 h-56 overflow-y-auto leading-relaxed"></pre>
 
               <div class="flex justify-between">
-                <button onclick="setDemoStep(4)" class="px-4 py-2 rounded-lg bg-[#161920] border border-[#23262F] text-zinc-300 font-mono text-xs">&larr; Back</button>
+                <button onclick="setDemoStep(4)" class="px-4 py-2 rounded-md bg-zinc-900/60 border border-zinc-800 text-zinc-300 font-mono text-xs">&larr; Back</button>
                 <span class="font-mono text-[11px] text-zinc-500 self-center">Browser Preview · Local Simulation</span>
               </div>
             </div>
@@ -398,14 +398,14 @@
           </div>
 
           <!-- Right 4 Cols: Live Compatibility Engine & Summary -->
-          <div class="lg:col-span-4 p-5 sm:p-6 bg-[#0E1015] space-y-5">
+          <div class="lg:col-span-4 p-5 sm:p-6 bg-zinc-950 space-y-5">
             <div>
-              <div class="font-mono text-xs font-semibold text-white mb-3">COMPATIBILITY ENGINE (6 CHECKS)</div>
+              <div class="font-sans text-xs font-semibold tracking-tight text-zinc-100 mb-3">COMPATIBILITY ENGINE (6 CHECKS)</div>
               <div id="compat-checks-list" class="space-y-2 font-mono text-[11px]"></div>
             </div>
 
-            <div class="pt-4 border-t border-[#23262F]">
-              <div class="font-mono text-xs font-semibold text-white mb-2.5">ACTIVE CONFIGURATION</div>
+            <div class="pt-4 border-t border-zinc-800">
+              <div class="font-sans text-xs font-semibold tracking-tight text-zinc-100 mb-2.5">ACTIVE CONFIGURATION</div>
               <div id="demo-summary" class="space-y-2 text-xs font-mono"></div>
             </div>
           </div>
@@ -416,10 +416,10 @@
   </section>
 
   <!-- 8-STAGE WORKFLOW -->
-  <section id="workflow" class="py-16 lg:py-24 border-b border-[#23262F]">
+  <section id="workflow" class="py-16 lg:py-24 border-b border-zinc-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="max-w-3xl mb-10">
-        <h2 class="font-display font-bold text-2xl sm:text-3xl text-white">
+        <h2 class="font-sans font-semibold text-2xl sm:text-3xl tracking-tight text-zinc-100">
           Eight-Stage Configuration Workflow
         </h2>
         <p class="text-sm text-zinc-400 mt-2 leading-relaxed">
@@ -428,36 +428,36 @@
       </div>
 
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-        <div class="p-4 rounded-xl bg-[#111318] border border-[#23262F]">
-          <h3 class="font-display font-semibold text-sm text-white">1. Vehicle Selection</h3>
+        <div class="p-4 rounded-md bg-zinc-900/40 border border-zinc-800">
+          <h3 class="font-sans font-semibold tracking-tight text-sm text-zinc-100">1. Vehicle Selection</h3>
           <p class="text-xs text-zinc-400 mt-1">Aerial, ground rovers, humanoid/legged, or custom systems.</p>
         </div>
-        <div class="p-4 rounded-xl bg-[#111318] border border-[#23262F]">
-          <h3 class="font-display font-semibold text-sm text-white">2. Controller &amp; Board Pack</h3>
+        <div class="p-4 rounded-md bg-zinc-900/40 border border-zinc-800">
+          <h3 class="font-sans font-semibold tracking-tight text-sm text-zinc-100">2. Controller &amp; Board Pack</h3>
           <p class="text-xs text-zinc-400 mt-1">STM32 BlackPill/Nucleo, ELARA F7, Pixhawk, or custom boards.</p>
         </div>
-        <div class="p-4 rounded-xl bg-[#111318] border border-[#23262F]">
-          <h3 class="font-display font-semibold text-sm text-white">3. Sensors &amp; Buses</h3>
+        <div class="p-4 rounded-md bg-zinc-900/40 border border-zinc-800">
+          <h3 class="font-sans font-semibold tracking-tight text-sm text-zinc-100">3. Sensors &amp; Buses</h3>
           <p class="text-xs text-zinc-400 mt-1">Integrated vs. external IMUs, baros, mags, GNSS, and LiDAR.</p>
         </div>
-        <div class="p-4 rounded-xl bg-[#111318] border border-[#23262F]">
-          <h3 class="font-display font-semibold text-sm text-white">4. Application Purpose</h3>
+        <div class="p-4 rounded-md bg-zinc-900/40 border border-zinc-800">
+          <h3 class="font-sans font-semibold tracking-tight text-sm text-zinc-100">4. Application Purpose</h3>
           <p class="text-xs text-zinc-400 mt-1">Autonomous navigation, FPV racing, surveying, or research.</p>
         </div>
-        <div class="p-4 rounded-xl bg-[#111318] border border-[#23262F]">
-          <h3 class="font-display font-semibold text-sm text-white">5. Control Architecture</h3>
+        <div class="p-4 rounded-md bg-zinc-900/40 border border-zinc-800">
+          <h3 class="font-sans font-semibold tracking-tight text-sm text-zinc-100">5. Control Architecture</h3>
           <p class="text-xs text-zinc-400 mt-1">PID loops, EKF state estimation, and visual behavior editor.</p>
         </div>
-        <div class="p-4 rounded-xl bg-[#111318] border border-[#23262F]">
-          <h3 class="font-display font-semibold text-sm text-white">6. Safety &amp; Failsafes</h3>
+        <div class="p-4 rounded-md bg-zinc-900/40 border border-zinc-800">
+          <h3 class="font-sans font-semibold tracking-tight text-sm text-zinc-100">6. Safety &amp; Failsafes</h3>
           <p class="text-xs text-zinc-400 mt-1">Configured fault responses for GPS, battery, and link loss.</p>
         </div>
-        <div class="p-4 rounded-xl bg-[#111318] border border-[#23262F]">
-          <h3 class="font-display font-semibold text-sm text-white">7. Firmware Generation</h3>
+        <div class="p-4 rounded-md bg-zinc-900/40 border border-zinc-800">
+          <h3 class="font-sans font-semibold tracking-tight text-sm text-zinc-100">7. Firmware Generation</h3>
           <p class="text-xs text-zinc-400 mt-1">Prepares drivers, pinmux, and control config for CMake.</p>
         </div>
-        <div class="p-4 rounded-xl bg-[#111318] border border-[#23262F]">
-          <h3 class="font-display font-semibold text-sm text-white">8. Build, Flash &amp; Verify</h3>
+        <div class="p-4 rounded-md bg-zinc-900/40 border border-zinc-800">
+          <h3 class="font-sans font-semibold tracking-tight text-sm text-zinc-100">8. Build, Flash &amp; Verify</h3>
           <p class="text-xs text-zinc-400 mt-1">Compiles ELF/HEX/BIN and flashes verified target boards.</p>
         </div>
       </div>
@@ -465,10 +465,10 @@
   </section>
 
   <!-- ARCHITECTURE & KERNEL EVIDENCE -->
-  <section id="architecture" class="py-16 lg:py-24 border-b border-[#23262F] bg-[#0D0F13]">
+  <section id="architecture" class="py-16 lg:py-24 border-b border-zinc-800 bg-zinc-950">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="max-w-3xl mb-10">
-        <h2 class="font-display font-bold text-2xl sm:text-3xl text-white">
+        <h2 class="font-sans font-semibold text-2xl sm:text-3xl tracking-tight text-zinc-100">
           Desktop &amp; Embedded Architecture
         </h2>
         <p class="text-sm text-zinc-400 mt-2 leading-relaxed">
@@ -478,20 +478,20 @@
 
       <!-- Layered Architecture Stack -->
       <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-10">
-        <div class="p-5 rounded-xl bg-[#111318] border border-[#23262F]">
-          <h3 class="font-display font-semibold text-base text-white">Qt 6 Desktop UI &amp; C++20 Core</h3>
+        <div class="p-5 rounded-md bg-zinc-900/40 border border-zinc-800">
+          <h3 class="font-sans font-semibold tracking-tight text-base text-zinc-100">Qt 6 Desktop UI &amp; C++20 Core</h3>
           <p class="text-xs text-zinc-400 mt-2 leading-relaxed">
             Qt Widgets with selective QML, JSON Schema project configs, SQLite history, Hardware Registry, and asynchronous QProcess execution.
           </p>
         </div>
-        <div class="p-5 rounded-xl bg-[#111318] border border-[#23262F]">
-          <h3 class="font-display font-semibold text-base text-white">Toolchain Adapters &amp; Extensions</h3>
+        <div class="p-5 rounded-md bg-zinc-900/40 border border-zinc-800">
+          <h3 class="font-sans font-semibold tracking-tight text-base text-zinc-100">Toolchain Adapters &amp; Extensions</h3>
           <p class="text-xs text-zinc-400 mt-2 leading-relaxed">
             Wraps CMake, Ninja, ARM GCC, and STM32_Programmer_CLI. Supports versioned board packs and customer plugins without core forks.
           </p>
         </div>
-        <div class="p-5 rounded-xl bg-[#111318] border border-[#23262F]">
-          <h3 class="font-display font-semibold text-base text-white">Preemptive C RTOS &amp; Board BSP</h3>
+        <div class="p-5 rounded-md bg-zinc-900/40 border border-zinc-800">
+          <h3 class="font-sans font-semibold tracking-tight text-base text-zinc-100">Preemptive C RTOS &amp; Board BSP</h3>
           <p class="text-xs text-zinc-400 mt-2 leading-relaxed">
             Cortex-M4 preemptive scheduler, IPC, watchdog, stack guard, fault dumping, CMSIS/STM32 HAL, and uniform board contract.
           </p>
@@ -500,32 +500,32 @@
 
       <!-- Real Kernel & Testbed Captures -->
       <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
-        <div onclick="openLightbox('assets/kernel_test_3.jpg', 'ANSA Drone Kernel — Priority Scheduler & 800-Tick Accuracy Report')" class="rounded-xl bg-[#111318] border border-[#23262F] hover:border-zinc-500 overflow-hidden cursor-zoom-in transition-colors group">
-          <div class="aspect-[16/10] bg-[#0B0C0E] overflow-hidden">
+        <div onclick="openLightbox('assets/kernel_test_3.jpg', 'ANSA Drone Kernel — Priority Scheduler & 800-Tick Accuracy Report')" class="rounded-md bg-zinc-900/40 border border-zinc-800 hover:border-zinc-500 overflow-hidden cursor-zoom-in transition-colors group">
+          <div class="aspect-[16/10] bg-zinc-950 overflow-hidden">
             <img src="assets/kernel_test_3.jpg" alt="ANSA Drone Kernel Scheduler" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300" />
           </div>
-          <div class="p-4 border-t border-[#23262F]">
-            <h3 class="font-display font-semibold text-sm text-white">C RTOS Kernel &amp; Priority Report</h3>
+          <div class="p-4 border-t border-zinc-800">
+            <h3 class="font-sans font-semibold tracking-tight text-sm text-zinc-100">C RTOS Kernel &amp; Priority Report</h3>
             <p class="text-xs text-zinc-400 mt-1">Preemptive task scheduler, sensor APIs, and failsafe tracing.</p>
           </div>
         </div>
 
-        <div onclick="openLightbox('assets/fsm_mission_runtime.jpg', 'ANSA FSM + Mission Runtime SITL (50 Hz)')" class="rounded-xl bg-[#111318] border border-[#23262F] hover:border-zinc-500 overflow-hidden cursor-zoom-in transition-colors group">
-          <div class="aspect-[16/10] bg-[#0B0C0E] overflow-hidden flex items-center justify-center">
+        <div onclick="openLightbox('assets/fsm_mission_runtime.jpg', 'ANSA FSM + Mission Runtime SITL (50 Hz)')" class="rounded-md bg-zinc-900/40 border border-zinc-800 hover:border-zinc-500 overflow-hidden cursor-zoom-in transition-colors group">
+          <div class="aspect-[16/10] bg-zinc-950 overflow-hidden flex items-center justify-center">
             <img src="assets/fsm_mission_runtime.jpg" alt="FSM Mission Runtime SITL" class="w-full h-full object-contain group-hover:scale-[1.02] transition-transform duration-300" />
           </div>
-          <div class="p-4 border-t border-[#23262F]">
-            <h3 class="font-display font-semibold text-sm text-white">FSM &amp; Mission Runtime SITL</h3>
+          <div class="p-4 border-t border-zinc-800">
+            <h3 class="font-sans font-semibold tracking-tight text-sm text-zinc-100">FSM &amp; Mission Runtime SITL</h3>
             <p class="text-xs text-zinc-400 mt-1">50 Hz guarded state transitions verified before hardware flash.</p>
           </div>
         </div>
 
-        <div onclick="openLightbox('assets/setup_runtime.jpg', 'STM32 Nucleo & Companion Hardware-in-the-Loop Bench')" class="rounded-xl bg-[#111318] border border-[#23262F] hover:border-zinc-500 overflow-hidden cursor-zoom-in transition-colors group">
-          <div class="aspect-[16/10] bg-[#0B0C0E] overflow-hidden">
+        <div onclick="openLightbox('assets/setup_runtime.jpg', 'STM32 Nucleo & Companion Hardware-in-the-Loop Bench')" class="rounded-md bg-zinc-900/40 border border-zinc-800 hover:border-zinc-500 overflow-hidden cursor-zoom-in transition-colors group">
+          <div class="aspect-[16/10] bg-zinc-950 overflow-hidden">
             <img src="assets/setup_runtime.jpg" alt="STM32 HIL Bench" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300" />
           </div>
-          <div class="p-4 border-t border-[#23262F]">
-            <h3 class="font-display font-semibold text-sm text-white">Hardware-in-the-Loop Testbed</h3>
+          <div class="p-4 border-t border-zinc-800">
+            <h3 class="font-sans font-semibold tracking-tight text-sm text-zinc-100">Hardware-in-the-Loop Testbed</h3>
             <p class="text-xs text-zinc-400 mt-1">Physical STM32 Nucleo &amp; companion board validation rig.</p>
           </div>
         </div>
@@ -537,7 +537,7 @@
   <section id="hardware" class="py-16 lg:py-24">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="max-w-3xl mb-10">
-        <h2 class="font-display font-bold text-2xl sm:text-3xl text-white">
+        <h2 class="font-sans font-semibold text-2xl sm:text-3xl tracking-tight text-zinc-100">
           Supported Boards &amp; Spaceborn Hardware
         </h2>
         <p class="text-sm text-zinc-400 mt-2 leading-relaxed">
@@ -546,42 +546,42 @@
       </div>
 
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-        <div onclick="openLightbox('assets/elara_fc_front.jpg', 'ELARA F7 — 6-Layer Flight Controller')" class="rounded-xl bg-[#111318] border border-[#23262F] hover:border-zinc-500 overflow-hidden cursor-zoom-in transition-colors group">
-          <div class="aspect-[16/10] bg-[#161920] overflow-hidden">
+        <div onclick="openLightbox('assets/elara_fc_front.jpg', 'ELARA F7 — 6-Layer Flight Controller')" class="rounded-md bg-zinc-900/40 border border-zinc-800 hover:border-zinc-500 overflow-hidden cursor-zoom-in transition-colors group">
+          <div class="aspect-[16/10] bg-zinc-900/60 overflow-hidden">
             <img src="assets/elara_fc_front.jpg" alt="ELARA F7" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300" />
           </div>
-          <div class="p-4 border-t border-[#23262F]">
-            <h3 class="font-display font-semibold text-sm text-white">ELARA F7</h3>
+          <div class="p-4 border-t border-zinc-800">
+            <h3 class="font-sans font-semibold tracking-tight text-sm text-zinc-100">ELARA F7</h3>
             <p class="text-xs text-zinc-400 mt-1">Custom 6-layer flight controller with integrated IMU &amp; baro.</p>
           </div>
         </div>
 
-        <div onclick="openLightbox('assets/hpu_front.jpg', 'Spaceborn HPU — High-Performance Processing Unit')" class="rounded-xl bg-[#111318] border border-[#23262F] hover:border-zinc-500 overflow-hidden cursor-zoom-in transition-colors group">
-          <div class="aspect-[16/10] bg-[#161920] overflow-hidden">
+        <div onclick="openLightbox('assets/hpu_front.jpg', 'Spaceborn HPU — High-Performance Processing Unit')" class="rounded-md bg-zinc-900/40 border border-zinc-800 hover:border-zinc-500 overflow-hidden cursor-zoom-in transition-colors group">
+          <div class="aspect-[16/10] bg-zinc-900/60 overflow-hidden">
             <img src="assets/hpu_front.jpg" alt="Spaceborn HPU" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300" />
           </div>
-          <div class="p-4 border-t border-[#23262F]">
-            <h3 class="font-display font-semibold text-sm text-white">Spaceborn HPU</h3>
+          <div class="p-4 border-t border-zinc-800">
+            <h3 class="font-sans font-semibold tracking-tight text-sm text-zinc-100">Spaceborn HPU</h3>
             <p class="text-xs text-zinc-400 mt-1">Companion compute board with quad FPC camera lanes &amp; dual RJ45.</p>
           </div>
         </div>
 
-        <div onclick="openLightbox('assets/aria_esc_50a.jpg', 'ARIA 50A — 4-in-1 DShot ESC')" class="rounded-xl bg-[#111318] border border-[#23262F] hover:border-zinc-500 overflow-hidden cursor-zoom-in transition-colors group">
-          <div class="aspect-[16/10] bg-[#0B0C0E] overflow-hidden">
+        <div onclick="openLightbox('assets/aria_esc_50a.jpg', 'ARIA 50A — 4-in-1 DShot ESC')" class="rounded-md bg-zinc-900/40 border border-zinc-800 hover:border-zinc-500 overflow-hidden cursor-zoom-in transition-colors group">
+          <div class="aspect-[16/10] bg-zinc-950 overflow-hidden">
             <img src="assets/aria_esc_50a.jpg" alt="ARIA 50A ESC" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300" />
           </div>
-          <div class="p-4 border-t border-[#23262F]">
-            <h3 class="font-display font-semibold text-sm text-white">ARIA 50A ESC</h3>
+          <div class="p-4 border-t border-zinc-800">
+            <h3 class="font-sans font-semibold tracking-tight text-sm text-zinc-100">ARIA 50A ESC</h3>
             <p class="text-xs text-zinc-400 mt-1">4-in-1 50A DShot ESC with current sensing and telemetry.</p>
           </div>
         </div>
 
-        <div onclick="openLightbox('photo_2026-11-25_19-57-07.jpg', 'SB ELIO v0.2 — Dual-MCU Control Board')" class="rounded-xl bg-[#111318] border border-[#23262F] hover:border-zinc-500 overflow-hidden cursor-zoom-in transition-colors group">
-          <div class="aspect-[16/10] bg-[#0B0C0E] overflow-hidden">
+        <div onclick="openLightbox('photo_2026-11-25_19-57-07.jpg', 'SB ELIO v0.2 — Dual-MCU Control Board')" class="rounded-md bg-zinc-900/40 border border-zinc-800 hover:border-zinc-500 overflow-hidden cursor-zoom-in transition-colors group">
+          <div class="aspect-[16/10] bg-zinc-950 overflow-hidden">
             <img src="photo_2026-11-25_19-57-07.jpg" alt="SB ELIO v0.2" class="w-full h-full object-contain group-hover:scale-[1.02] transition-transform duration-300" />
           </div>
-          <div class="p-4 border-t border-[#23262F]">
-            <h3 class="font-display font-semibold text-sm text-white">SB ELIO v0.2</h3>
+          <div class="p-4 border-t border-zinc-800">
+            <h3 class="font-sans font-semibold tracking-tight text-sm text-zinc-100">SB ELIO v0.2</h3>
             <p class="text-xs text-zinc-400 mt-1">Dual-MCU board pairing ESP32-S3 with RP2350B.</p>
           </div>
         </div>
@@ -591,12 +591,12 @@
 
   <!-- LIGHTBOX MODAL -->
   <div id="lightbox-modal" onclick="closeLightbox()" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/90 backdrop-blur-md p-4">
-    <div onclick="event.stopPropagation()" class="w-full max-w-5xl rounded-2xl bg-[#111318] border border-[#23262F] overflow-hidden shadow-2xl panel-fade">
-      <div class="px-5 py-3.5 bg-[#161920] border-b border-[#23262F] flex items-center justify-between gap-4">
-        <span id="lightbox-caption" class="font-mono text-xs text-white truncate">INSPECTING</span>
-        <button onclick="closeLightbox()" class="text-zinc-400 hover:text-white font-mono text-xs px-2.5 py-1 rounded bg-[#0B0C0E] border border-[#23262F]">ESC / CLOSE</button>
+    <div onclick="event.stopPropagation()" class="w-full max-w-5xl rounded-md bg-zinc-900/40 border border-zinc-800 overflow-hidden shadow-2xl panel-fade">
+      <div class="px-5 py-3.5 bg-zinc-900/60 border-b border-zinc-800 flex items-center justify-between gap-4">
+        <span id="lightbox-caption" class="font-mono text-xs text-zinc-100 truncate">INSPECTING</span>
+        <button onclick="closeLightbox()" class="text-zinc-400 hover:text-zinc-100 font-mono text-xs px-2.5 py-1 rounded bg-zinc-950 border border-zinc-800">ESC / CLOSE</button>
       </div>
-      <div class="bg-[#0B0C0E] max-h-[78vh] flex items-center justify-center p-4">
+      <div class="bg-zinc-950 max-h-[78vh] flex items-center justify-center p-4">
         <img id="lightbox-img" src="" alt="Preview" class="max-h-[72vh] w-auto object-contain rounded" />
       </div>
     </div>
@@ -613,10 +613,10 @@
     };
 
     const BOARD_THUMBS = {
-      elara: `<img src="assets/elara_fc_front.jpg" alt="ELARA F7" class="w-12 h-12 rounded-lg object-cover border border-[#23262F] shrink-0" />`,
-      elio: `<img src="photo_2026-11-25_19-57-07.jpg" alt="SB ELIO" class="w-12 h-12 rounded-lg object-contain bg-[#0B0C0E] border border-[#23262F] shrink-0" />`,
-      l476: `<img src="assets/setup_runtime.jpg" alt="STM32 Nucleo" class="w-12 h-12 rounded-lg object-cover border border-[#23262F] shrink-0" />`,
-      default: `<div class="w-12 h-12 rounded-lg bg-[#111318] border border-[#23262F] flex items-center justify-center text-zinc-300 shrink-0"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3"/></svg></div>`
+      elara: `<img src="assets/elara_fc_front.jpg" alt="ELARA F7" class="w-12 h-12 rounded-md object-cover border border-zinc-800 shrink-0" />`,
+      elio: `<img src="photo_2026-11-25_19-57-07.jpg" alt="SB ELIO" class="w-12 h-12 rounded-md object-contain bg-zinc-950 border border-zinc-800 shrink-0" />`,
+      l476: `<img src="assets/setup_runtime.jpg" alt="STM32 Nucleo" class="w-12 h-12 rounded-md object-cover border border-zinc-800 shrink-0" />`,
+      default: `<div class="w-12 h-12 rounded-md bg-zinc-900/40 border border-zinc-800 flex items-center justify-center text-zinc-300 shrink-0"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3"/></svg></div>`
     };
 
     const VEHICLES = [
@@ -666,8 +666,8 @@
       document.querySelectorAll('.step-btn').forEach(b => {
         const active = parseInt(b.dataset.step, 10) === n;
         b.className = active
-          ? 'step-btn px-3 py-1.5 rounded-lg bg-white/10 text-white border border-zinc-400/50'
-          : 'step-btn px-3 py-1.5 rounded-lg bg-[#0E131B] text-zinc-400 border border-[#23262F] hover:text-white';
+          ? 'step-btn px-3 py-1.5 rounded-md bg-white/10 text-zinc-100 border border-zinc-400/50'
+          : 'step-btn px-3 py-1.5 rounded-md bg-zinc-900/40 text-zinc-400 border border-zinc-800 hover:text-zinc-100';
       });
       if (n === 5 && !document.getElementById('demo-console').textContent.trim()) {
         document.getElementById('demo-console').textContent = 'Ready. Click "1. Build Firmware" to run CMake + Ninja + ARM GCC.\n';
@@ -751,10 +751,10 @@
       document.getElementById('vehicle-grid').innerHTML = VEHICLES.map(v => {
         const active = v.id === state.vehicle;
         return `
-          <button onclick="selectVehicle('${v.id}')" class="text-left p-4 rounded-xl border transition-all flex items-center gap-3.5 ${active ? 'bg-white/10 border-zinc-400/60' : 'bg-[#0B0C0E] border-[#23262F] hover:border-slate-700'}">
+          <button onclick="selectVehicle('${v.id}')" class="text-left p-4 rounded-md border transition-all flex items-center gap-3.5 ${active ? 'bg-white/10 border-zinc-400/60' : 'bg-zinc-950 border-zinc-800 hover:border-zinc-700'}">
             ${VEHICLE_SVGS[v.id]}
             <div class="min-w-0">
-              <div class="font-display font-semibold text-sm text-white">${v.name}</div>
+              <div class="font-sans font-semibold tracking-tight text-sm text-zinc-100">${v.name}</div>
               <div class="font-mono text-[11px] text-zinc-400 mt-1">${v.sub}</div>
             </div>
           </button>
@@ -767,11 +767,11 @@
         const active = b.id === state.board;
         const thumb = BOARD_THUMBS[b.id] || BOARD_THUMBS.default;
         return `
-          <button onclick="selectBoard('${b.id}')" class="text-left p-4 rounded-xl border transition-all flex items-center gap-3.5 ${active ? 'bg-white/10 border-zinc-400/60' : 'bg-[#0B0C0E] border-[#23262F] hover:border-slate-700'} ${!supported ? 'opacity-50' : ''}">
+          <button onclick="selectBoard('${b.id}')" class="text-left p-4 rounded-md border transition-all flex items-center gap-3.5 ${active ? 'bg-white/10 border-zinc-400/60' : 'bg-zinc-950 border-zinc-800 hover:border-zinc-700'} ${!supported ? 'opacity-50' : ''}">
             ${thumb}
             <div class="min-w-0 flex-1">
               <div class="flex items-center justify-between gap-2">
-                <span class="font-display font-semibold text-sm text-white truncate">${b.name}</span>
+                <span class="font-sans font-semibold tracking-tight text-sm text-zinc-100 truncate">${b.name}</span>
                 <span class="font-mono text-[10px] px-1.5 py-0.5 rounded shrink-0 ${supported ? 'bg-emerald-500/15 text-emerald-300' : 'bg-rose-500/15 text-rose-300'}">${supported ? 'COMPATIBLE' : 'UNSUPPORTED'}</span>
               </div>
               <div class="font-mono text-[11px] text-zinc-400 mt-1">${b.mcu}</div>
@@ -787,7 +787,7 @@
       document.getElementById('sensor-groups').innerHTML = groups.map(g => {
         const items = SENSORS.filter(s => s.group === g && s.vehicles.includes(state.vehicle));
         return `
-          <div class="rounded-xl bg-[#0B0C0E] border border-[#23262F] p-3.5">
+          <div class="rounded-md bg-zinc-950 border border-zinc-800 p-3.5">
             <div class="font-mono text-[11px] text-zinc-300 mb-2.5">${g.toUpperCase()}</div>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
               ${items.map(s => {
@@ -795,12 +795,12 @@
                 const checked = isInt || state.sensors.includes(s.id);
                 const busMissing = !board.buses.includes(s.bus);
                 return `
-                  <button onclick="toggleSensor('${s.id}')" class="flex items-center justify-between p-2.5 rounded-lg border text-left transition-colors ${checked ? 'bg-[#161920] border-zinc-400/50' : 'bg-[#111318] border-[#23262F] hover:border-slate-700'}">
+                  <button onclick="toggleSensor('${s.id}')" class="flex items-center justify-between p-2.5 rounded-md border text-left transition-colors ${checked ? 'bg-zinc-900/60 border-zinc-400/50' : 'bg-zinc-900/40 border-zinc-800 hover:border-zinc-700'}">
                     <div>
-                      <div class="text-xs font-medium text-white">${s.name}</div>
+                      <div class="text-xs font-medium text-zinc-100">${s.name}</div>
                       <div class="font-mono text-[10px] ${busMissing && checked ? 'text-rose-400' : 'text-zinc-500'}">${s.bus} · ${isInt ? 'INTEGRATED' : 'EXTERNAL'}</div>
                     </div>
-                    <span class="font-mono text-[10px] px-2 py-0.5 rounded ${checked ? 'bg-white/15 text-white' : 'bg-slate-800 text-zinc-500'}">${checked ? 'ON' : 'OFF'}</span>
+                    <span class="font-mono text-[10px] px-2 py-0.5 rounded ${checked ? 'bg-white/15 text-zinc-100' : 'bg-zinc-800 text-zinc-500'}">${checked ? 'ON' : 'OFF'}</span>
                   </button>
                 `;
               }).join('')}
@@ -814,8 +814,8 @@
       document.getElementById('app-grid').innerHTML = veh.apps.map(a => {
         const active = a === state.app;
         return `
-          <button onclick="selectApp('${a}')" class="text-left p-3.5 rounded-xl border transition-all ${active ? 'bg-white/10 border-zinc-400/60' : 'bg-[#0B0C0E] border-[#23262F] hover:border-slate-700'}">
-            <div class="font-display font-semibold text-sm text-white">${a}</div>
+          <button onclick="selectApp('${a}')" class="text-left p-3.5 rounded-md border transition-all ${active ? 'bg-white/10 border-zinc-400/60' : 'bg-zinc-950 border-zinc-800 hover:border-zinc-700'}">
+            <div class="font-sans font-semibold tracking-tight text-sm text-zinc-100">${a}</div>
           </button>
         `;
       }).join('');
@@ -829,15 +829,15 @@
       document.getElementById('compat-checks-list').innerHTML = comp.checks.map(c => {
         const icon = c.warn ? '!' : (c.ok ? '✓' : '✕');
         const col = c.warn ? 'text-amber-300' : (c.ok ? 'text-emerald-400' : 'text-rose-400');
-        return `<div class="flex items-center justify-between px-2.5 py-1.5 rounded bg-[#0B0C0E] border border-[#23262F]"><span class="text-zinc-300">${c.label}</span><span class="${col} font-bold">${icon}</span></div>`;
+        return `<div class="flex items-center justify-between px-2.5 py-1.5 rounded bg-zinc-950 border border-zinc-800"><span class="text-zinc-300">${c.label}</span><span class="${col} font-bold">${icon}</span></div>`;
       }).join('');
 
       const activeSensors = SENSORS.filter(s => state.sensors.includes(s.id)).map(s => s.name).join(', ') || 'None';
       document.getElementById('demo-summary').innerHTML = `
-        <div class="p-2.5 rounded bg-[#0B0C0E] border border-[#23262F]"><span class="text-zinc-500">VEHICLE:</span> <span class="text-white">${veh.name}</span></div>
-        <div class="p-2.5 rounded bg-[#0B0C0E] border border-[#23262F]"><span class="text-zinc-500">BOARD PACK:</span> <span class="text-zinc-200">${board.pack}</span></div>
-        <div class="p-2.5 rounded bg-[#0B0C0E] border border-[#23262F]"><span class="text-zinc-500">SENSORS:</span> <span class="text-slate-200">${activeSensors}</span></div>
-        <div class="p-2.5 rounded bg-[#0B0C0E] border border-[#23262F]"><span class="text-zinc-500">APP:</span> <span class="text-white">${state.app}</span></div>
+        <div class="p-2.5 rounded bg-zinc-950 border border-zinc-800"><span class="text-zinc-500">VEHICLE:</span> <span class="text-zinc-100">${veh.name}</span></div>
+        <div class="p-2.5 rounded bg-zinc-950 border border-zinc-800"><span class="text-zinc-500">BOARD PACK:</span> <span class="text-zinc-200">${board.pack}</span></div>
+        <div class="p-2.5 rounded bg-zinc-950 border border-zinc-800"><span class="text-zinc-500">SENSORS:</span> <span class="text-zinc-100">${activeSensors}</span></div>
+        <div class="p-2.5 rounded bg-zinc-950 border border-zinc-800"><span class="text-zinc-500">APP:</span> <span class="text-zinc-100">${state.app}</span></div>
       `;
 
       const flashBtn = document.getElementById('btn-flash');
@@ -925,7 +925,7 @@
         lbl.textContent = 'FLASH & VERIFY COMPLETE · TARGET RUNNING';
         document.getElementById('flash-target-state').textContent = 'Running RTOS';
         document.getElementById('flash-target-state').className = 'text-[10px] text-emerald-400';
-        document.getElementById('flash-target-icon').className = 'w-9 h-9 rounded-lg bg-emerald-500/15 border border-emerald-400/50 flex items-center justify-center text-emerald-300 transition-colors';
+        document.getElementById('flash-target-icon').className = 'w-9 h-9 rounded-md bg-emerald-500/15 border border-emerald-400/50 flex items-center justify-center text-emerald-300 transition-colors';
         con.textContent += `\n[SUCCESS] Target reset. RTOS heartbeats active.\n`;
         con.scrollTop = con.scrollHeight;
       }, 1050);
